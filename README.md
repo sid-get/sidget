@@ -1,2 +1,3 @@
-# sidget
-sid-get for FNAF. Safe with all FNAF games with modded games in addition.
+# sid-get; the perfect tool to download all FNAF games
+
+
